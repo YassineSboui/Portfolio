@@ -64,7 +64,7 @@
         <h1 class="case__title">Clinic AI</h1>
         <div class="case__meta"><p class="case__kind">WhatsApp Assistant</p><p class="status status--pilot "><span class="status__dot" aria-hidden="true"></span>Pilot-ready</p></div>
         <p class="case__summary">A WhatsApp assistant for clinics that answers in the patient&#x27;s language and books appointments — and only ever quotes prices the clinic published.</p>
-        <div class="case__links"><span class="note-private">Private repository</span></div>
+        <div class="case__links"><a class="btn" href="https://novadigital-clinic.onrender.com" target="_blank" rel="noopener">Open the live app</a><span class="note-private">Private repository · the demo sleeps and wakes in under a minute</span></div>
       </header>
       <figure class="case__film wrap">
         <div class="project__media frame">
@@ -80,7 +80,7 @@
         <div class="case__content">
         <section class="case__sec" id="overview" aria-labelledby="overview-h">
           <h2 class="case__h" id="overview-h">Overview</h2>
-          <p class="case__lede">Turkish clinics sell to foreign patients over WhatsApp, where replies come late and without a price. This answers the Meta webhook in the patient&#x27;s language and books against an editable weekly calendar. Every price the model writes is re-extracted against an allow-list built from the clinic&#x27;s price list and FAQ; a reply carrying an unlisted figure is discarded whole, booking marker included. Seven classes of bad booking marker are rejected before an appointment exists, and a coordinator can seize a thread mid-generation — the in-flight reply is dropped at send time. Exercised end to end against a Meta test number: pilot-ready, not yet in production.</p>
+          <p class="case__lede">Turkish clinics sell to foreign patients over WhatsApp, where replies come late and without a price. This answers the Meta webhook in the patient&#x27;s language and books against an editable weekly calendar. Every price the model writes is re-extracted against an allow-list built from the clinic&#x27;s price list and FAQ; a reply carrying an unlisted figure is discarded whole, booking marker included. Eight classes of bad booking marker are rejected before an appointment exists. When a patient asks for something the assistant should not decide, such as a discount, the chat goes to the team: a manager assigns it, a coordinator takes it over in one click and the assistant goes quiet from the next message. The command center installs as an app, and a remembered phone opens with a PIN. Exercised end to end against a Meta test number, with a live demo clinic: pilot-ready, not yet in production.</p>
         </section>
         <section class="case__sec" id="problem" aria-labelledby="problem-h">
           <h2 class="case__h" id="problem-h">Problem and objectives</h2>
@@ -108,7 +108,7 @@
             </g><g class="arch__node" data-node="llm" tabindex="0" role="button" aria-describedby="arch-clinic-ai-llm" style="--i:3" transform="translate(612 22)">
               <rect width="188" height="72" rx="2" />
               <text class="arch__name" x="14" y="29">Model</text>
-              <text class="arch__tech" x="14" y="51">Anthropic SDK</text>
+              <text class="arch__tech" x="14" y="51">four providers</text>
             </g><g class="arch__node" data-node="guard" tabindex="0" role="button" aria-describedby="arch-clinic-ai-guard" style="--i:4" transform="translate(612 146)">
               <rect width="188" height="72" rx="2" />
               <text class="arch__name" x="14" y="29">Price guard</text>
@@ -119,8 +119,8 @@
               <text class="arch__tech" x="14" y="51">weekly calendar</text>
             </g><g class="arch__node" data-node="ops" tabindex="0" role="button" aria-describedby="arch-clinic-ai-ops" style="--i:6" transform="translate(908 270)">
               <rect width="188" height="72" rx="2" />
-              <text class="arch__name" x="14" y="29">Operator dashboard</text>
-              <text class="arch__tech" x="14" y="51">vanilla JS · SQLite</text>
+              <text class="arch__name" x="14" y="29">Command center</text>
+              <text class="arch__tech" x="14" y="51">vanilla JS · SQLite · P…</text>
             </g>
               </svg>
             </div>
@@ -130,12 +130,12 @@
               <p class="arch__detail-desc">Text or a voice note, in the patient&#x27;s language.</p>
             </div>
             <figcaption>Select a component to see what it does and what it connects to.<span class="arch__swipe"> On a narrow screen, swipe the drawing sideways to see all of it.</span></figcaption>
-            <ul class="arch__list"><li id="arch-clinic-ai-wa" data-node="wa"><strong>Patient</strong> <span class="arch__tech-full">WhatsApp</span> — Text or a voice note, in the patient&#x27;s language.</li><li id="arch-clinic-ai-hook" data-node="hook"><strong>Webhook</strong> <span class="arch__tech-full">WhatsApp Cloud API · Express</span> — Delivery runs in a per-user promise queue, before the assistant turn is committed.</li><li id="arch-clinic-ai-whisper" data-node="whisper"><strong>Voice worker</strong> <span class="arch__tech-full">faster-whisper, local</span> — Voice notes transcribed on the machine, with a four-level fallback chain.</li><li id="arch-clinic-ai-llm" data-node="llm"><strong>Model</strong> <span class="arch__tech-full">Anthropic SDK</span> — Drafts the reply and any booking marker.</li><li id="arch-clinic-ai-guard" data-node="guard"><strong>Price guard</strong> <span class="arch__tech-full">allow-list</span> — Any figure not on the clinic&#x27;s list and the whole reply is discarded, booking included.</li><li id="arch-clinic-ai-book" data-node="book"><strong>Booking</strong> <span class="arch__tech-full">weekly calendar</span> — Seven classes of bad booking marker are rejected before an appointment exists.</li><li id="arch-clinic-ai-ops" data-node="ops"><strong>Operator dashboard</strong> <span class="arch__tech-full">vanilla JS · SQLite</span> — Staff take over a thread mid-reply; the in-flight answer is dropped at send time.</li></ul>
+            <ul class="arch__list"><li id="arch-clinic-ai-wa" data-node="wa"><strong>Patient</strong> <span class="arch__tech-full">WhatsApp</span> — Text or a voice note, in the patient&#x27;s language.</li><li id="arch-clinic-ai-hook" data-node="hook"><strong>Webhook</strong> <span class="arch__tech-full">WhatsApp Cloud API · Express</span> — Delivery runs in a per-user promise queue, before the assistant turn is committed.</li><li id="arch-clinic-ai-whisper" data-node="whisper"><strong>Voice worker</strong> <span class="arch__tech-full">faster-whisper, local</span> — Voice notes transcribed on the clinic&#x27;s own machine, with a four-level fallback chain; the hosted demo uses an online Whisper.</li><li id="arch-clinic-ai-llm" data-node="llm"><strong>Model</strong> <span class="arch__tech-full">four providers</span> — Anthropic, Azure OpenAI, ECS or any OpenAI-compatible endpoint; drafts the reply and any booking marker.</li><li id="arch-clinic-ai-guard" data-node="guard"><strong>Price guard</strong> <span class="arch__tech-full">allow-list</span> — Any figure not on the clinic&#x27;s list and the whole reply is discarded, booking included.</li><li id="arch-clinic-ai-book" data-node="book"><strong>Booking</strong> <span class="arch__tech-full">weekly calendar</span> — Eight classes of bad booking marker are rejected before an appointment exists.</li><li id="arch-clinic-ai-ops" data-node="ops"><strong>Command center</strong> <span class="arch__tech-full">vanilla JS · SQLite · PWA</span> — A manager assigns a chat; a coordinator takes it over in one click and the assistant goes quiet from the next message.</li></ul>
           </figure>
         </section>
         <section class="case__sec" id="engineering" aria-labelledby="engineering-h">
           <h2 class="case__h" id="engineering-h">Engineering challenges and decisions</h2>
-          <ul class="notes"><li>Price allow-list filter over model output, with Russian, Arabic and Turkish currency words</li><li>Resident faster-whisper worker transcribes voice notes locally, with a four-level fallback chain</li><li>Delivery runs inside a per-user promise queue, before the assistant turn is committed</li><li>Operator dashboard with no front-end dependencies, no innerHTML, 8 XSS vectors asserted</li></ul><div class="case-decision"><h3>Discard the reply</h3><dl>
+          <ul class="notes"><li>Price allow-list filter over model output, with Russian, Arabic and Turkish currency words</li><li>Resident faster-whisper worker transcribes voice notes on the clinic&#x27;s machine, with a four-level fallback chain</li><li>Delivery runs inside a per-user promise queue, before the assistant turn is committed</li><li>Command center with no front-end dependencies, no innerHTML, 7 XSS vectors asserted on every build</li></ul><div class="case-decision"><h3>Discard the reply</h3><dl>
               <div><dt>The constraint</dt><dd>The assistant answers foreign patients for Turkish clinics over WhatsApp, and must never quote a price it invented.</dd></div>
               <div><dt>What I rejected</dt><dd>Correcting the number.</dd></div>
               <div><dt>What I did</dt><dd>Every price the model writes is re-extracted against an allow-list built from the clinic&#x27;s price list and FAQ; a reply carrying an unlisted figure is discarded whole, booking marker included.</dd></div>
@@ -143,19 +143,19 @@
         </section>
         <section class="case__sec" id="stack" aria-labelledby="stack-h">
           <h2 class="case__h" id="stack-h">Technologies</h2>
-          <ul class="tags"><li>Node.js 22</li><li>Express</li><li>better-sqlite3</li><li>WhatsApp Cloud API</li><li>Anthropic SDK</li><li>faster-whisper</li><li>Playwright</li><li>Vanilla JS</li></ul><p class="case__small">Also in use: SQLite.</p>
+          <ul class="tags"><li>Node.js 22</li><li>Express</li><li>better-sqlite3</li><li>WhatsApp Cloud API</li><li>Anthropic SDK</li><li>OpenAI SDK</li><li>faster-whisper</li><li>Playwright</li><li>Vanilla JS</li></ul><p class="case__small">Also in use: SQLite.</p>
         </section>
         <section class="case__sec" id="contribution" aria-labelledby="contribution-h">
           <h2 class="case__h" id="contribution-h">My contribution</h2>
-          <p>Sole developer — Node backend, LLM pipeline, live operator dashboard, local voice transcription.</p>
+          <p>Sole developer — Node backend, LLM pipeline, the team&#x27;s command center (an installable app), voice-note transcription.</p>
         </section>
         <section class="case__sec" id="screens" aria-labelledby="screens-h">
           <h2 class="case__h" id="screens-h">Screens</h2>
-          <p class="case__small">Stills from the demo film.</p><ul class="shots"><li class="shot shot--still frame"><img src="../assets/img/work/clinic-ai-still-1.jpg" alt="Still from the Clinic AI demo film" width="960" height="540" loading="lazy" decoding="async" /></li><li class="shot shot--still frame"><img src="../assets/img/work/clinic-ai-still-2.jpg" alt="Still from the Clinic AI demo film" width="960" height="540" loading="lazy" decoding="async" /></li><li class="shot shot--still frame"><img src="../assets/img/work/clinic-ai-still-3.jpg" alt="Still from the Clinic AI demo film" width="960" height="540" loading="lazy" decoding="async" /></li></ul>
+          <p class="case__small">Stills from the demo film, then screens captured from the running app.</p><ul class="shots"><li class="shot shot--still frame"><img src="../assets/img/work/clinic-ai-still-1.jpg" alt="Still from the Clinic AI demo film" width="960" height="540" loading="lazy" decoding="async" /></li><li class="shot shot--still frame"><img src="../assets/img/work/clinic-ai-still-2.jpg" alt="Still from the Clinic AI demo film" width="960" height="540" loading="lazy" decoding="async" /></li><li class="shot shot--still frame"><img src="../assets/img/work/clinic-ai-still-3.jpg" alt="Still from the Clinic AI demo film" width="960" height="540" loading="lazy" decoding="async" /></li></ul><ul class="shots shots--phones"><li class="shot shot--phone"><img src="../assets/img/work/clinic-ai-screen-01-patient-price-quote.jpg" alt="Clinic AI on a phone: patient price quote" width="480" loading="lazy" decoding="async" /></li><li class="shot shot--phone"><img src="../assets/img/work/clinic-ai-screen-02-patient-offered-times.jpg" alt="Clinic AI on a phone: patient offered times" width="480" loading="lazy" decoding="async" /></li><li class="shot shot--phone"><img src="../assets/img/work/clinic-ai-screen-03-patient-booked-then-handed-off.jpg" alt="Clinic AI on a phone: patient booked then handed off" width="480" loading="lazy" decoding="async" /></li><li class="shot shot--phone"><img src="../assets/img/work/clinic-ai-screen-04-coordinator-pin-unlock.jpg" alt="Clinic AI on a phone: coordinator pin unlock" width="480" loading="lazy" decoding="async" /></li><li class="shot shot--phone"><img src="../assets/img/work/clinic-ai-screen-06-coordinator-thread.jpg" alt="Clinic AI on a phone: coordinator thread" width="480" loading="lazy" decoding="async" /></li></ul>
         </section>
         <section class="case__sec" id="results" aria-labelledby="results-h">
           <h2 class="case__h" id="results-h">Results</h2>
-          <dl class="schedule"><div><dt>7</dt><dd>languages</dd></div><div><dt>4</dt><dd>staff roles</dd></div><div><dt>8</dt><dd>XSS vectors asserted against the operator dashboard</dd></div><div><dt>Pilot-ready</dt><dd>exercised end to end against a Meta test number; not yet in production</dd></div></dl>
+          <dl class="schedule"><div><dt>7</dt><dd>languages</dd></div><div><dt>4</dt><dd>staff roles</dd></div><div><dt>7</dt><dd>XSS vectors asserted against the command center on every build</dd></div><div><dt>Pilot-ready</dt><dd>exercised end to end against a Meta test number, with a live demo clinic; not yet in production</dd></div></dl>
         </section>
         </div>
       </div>
