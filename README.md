@@ -26,14 +26,14 @@ Live: <https://yassinesboui.vercel.app/> — also served at <https://yassinesbou
 
 | Project | Stack | Demo | Source |
 | --- | --- | --- | --- |
-| [Tachkilti](https://yassinesboui.vercel.app/work/tachkilti) — Football & Padel App | Nuxt 4 · Vue 3 · TypeScript · Drizzle ORM | film | private |
+| [Tachkilti](https://yassinesboui.vercel.app/work/tachkilti) — Football & Padel App | Nuxt 4 · Vue 3 · TypeScript · Drizzle ORM | film · [live](https://tachkilti.vercel.app) | private |
 | [Elise.Studio](https://yassinesboui.vercel.app/work/elise-studio) — Multi-Tenant Platform | .NET 10 · Vue 3 · PostgreSQL RLS · YARP | film | private |
 | [NeoLibrary](https://yassinesboui.vercel.app/work/neolibrary) — Design System | Vue 3 · TypeScript · PrimeVue 4 · Tailwind CSS | film | private |
 | [Talent Bridge](https://yassinesboui.vercel.app/work/talent-bridge) — Matching Engine | Python · FastAPI · PyTorch · sentence-transformers | film | [GitHub](https://github.com/YassineSboui/Talent-Bridge) |
-| [WarraChain](https://yassinesboui.vercel.app/work/warrachain) — Blockchain Warranty Platform | Solidity · Ethereum · Hardhat · OpenZeppelin | film | private |
-| [TripMate](https://yassinesboui.vercel.app/work/tripmate) — Travel Planner PWA | Next.js 16 · React 19 · TypeScript · MongoDB | film | private |
-| [Clinic AI](https://yassinesboui.vercel.app/work/clinic-ai) — WhatsApp Assistant | Node.js 22 · Express · better-sqlite3 · WhatsApp Cloud API | film | private |
-| [Auto-École](https://yassinesboui.vercel.app/work/auto-ecole) — Driving-School Platform | Flutter · Dart · Spring Boot 4.1 · Java 17 | film | private |
+| [WarraChain](https://yassinesboui.vercel.app/work/warrachain) — Blockchain Warranty Platform | Solidity · Ethereum · Hardhat · OpenZeppelin | film · [live](https://warrachain.onrender.com) | private |
+| [TripMate](https://yassinesboui.vercel.app/work/tripmate) — Travel Planner PWA | Next.js 16 · React 19 · TypeScript · MongoDB | film · [live](https://tripmate-tn.vercel.app) | private |
+| [Clinic AI](https://yassinesboui.vercel.app/work/clinic-ai) — WhatsApp Assistant | Node.js 22 · Express · better-sqlite3 · WhatsApp Cloud API | film · [live](https://novadigital-clinic.onrender.com) | private |
+| [Auto-École](https://yassinesboui.vercel.app/work/auto-ecole) — Driving-School App, Web & Android | Flutter · Dart · Spring Boot 4.1 · Java 17 | film · [live](https://auto-ecole-tn.vercel.app) | private |
 | [MRAYAQ](https://yassinesboui.vercel.app/work/mrayaq) — Menswear Brand Site | Vue 3 · TypeScript · .NET 8 · Minimal API | film | [GitHub](https://github.com/YassineSboui/Mrayaq-Commerce-Platform) |
 | [Symptom Triage Console](https://yassinesboui.vercel.app/work/medical-nlp) — Medical NLP | Python · FastAPI · scikit-learn · Streamlit | film | [GitHub](https://github.com/YassineSboui/Medical-Prescription-NLP-System) |
 
