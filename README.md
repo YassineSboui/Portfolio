@@ -28,9 +28,9 @@ Live: <https://yassinesboui.vercel.app/> — also served at <https://yassinesbou
 | --- | --- | --- | --- |
 | [Tachkilti](https://yassinesboui.vercel.app/work/tachkilti) — Football & Padel App | Nuxt 4 · Vue 3 · TypeScript · Drizzle ORM | film | private |
 | [Elise.Studio](https://yassinesboui.vercel.app/work/elise-studio) — Multi-Tenant Platform | .NET 10 · Vue 3 · PostgreSQL RLS · YARP | film | private |
-| [NeoForm](https://yassinesboui.vercel.app/work/neoform) — Low-Code Platform | ASP.NET Core · PostgreSQL · EF Core · Vue 3 | film | private |
 | [NeoLibrary](https://yassinesboui.vercel.app/work/neolibrary) — Design System | Vue 3 · TypeScript · PrimeVue 4 · Tailwind CSS | film | private |
 | [Talent Bridge](https://yassinesboui.vercel.app/work/talent-bridge) — Matching Engine | Python · FastAPI · PyTorch · sentence-transformers | film | [GitHub](https://github.com/YassineSboui/Talent-Bridge) |
+| [WarraChain](https://yassinesboui.vercel.app/work/warrachain) — Blockchain Warranty Platform | Solidity · Ethereum · Hardhat · OpenZeppelin | film | private |
 | [TripMate](https://yassinesboui.vercel.app/work/tripmate) — Travel Planner PWA | Next.js 16 · React 19 · TypeScript · MongoDB | film | private |
 | [Clinic AI](https://yassinesboui.vercel.app/work/clinic-ai) — WhatsApp Assistant | Node.js 22 · Express · better-sqlite3 · WhatsApp Cloud API | film | private |
 | [Auto-École](https://yassinesboui.vercel.app/work/auto-ecole) — Driving-School Platform | Flutter · Dart · Spring Boot 4.1 · Java 17 | film | private |

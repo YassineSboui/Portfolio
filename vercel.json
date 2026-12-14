@@ -12,6 +12,11 @@
       "source": "/Portfolio/:path*",
       "destination": "/:path*",
       "permanent": true
+    },
+    {
+      "source": "/work/neoform",
+      "destination": "/work/elise-studio",
+      "permanent": true
     }
   ],
   "headers": [
