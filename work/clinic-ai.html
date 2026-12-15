@@ -62,7 +62,7 @@
       <header class="case__head wrap">
         <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../projects">All projects</a></li><li aria-current="page">Clinic AI</li></ol></nav>
         <h1 class="case__title">Clinic AI</h1>
-        <div class="case__meta"><p class="case__kind">WhatsApp Assistant</p><p class="status status--pilot "><span class="status__dot" aria-hidden="true"></span>Pilot-ready</p></div>
+        <div class="case__meta"><p class="case__kind">WhatsApp Assistant</p><p class="status status--live "><span class="status__dot" aria-hidden="true"></span>Live demo · pilot-ready</p></div>
         <p class="case__summary">A WhatsApp assistant for clinics that answers in the patient&#x27;s language and books appointments — and only ever quotes prices the clinic published.</p>
         <div class="case__links"><a class="btn" href="https://novadigital-clinic.onrender.com" target="_blank" rel="noopener">Open the live app</a><span class="note-private">Private repository · the demo sleeps and wakes in under a minute</span></div>
       </header>
@@ -108,7 +108,7 @@
             </g><g class="arch__node" data-node="llm" tabindex="0" role="button" aria-describedby="arch-clinic-ai-llm" style="--i:3" transform="translate(612 22)">
               <rect width="188" height="72" rx="2" />
               <text class="arch__name" x="14" y="29">Model</text>
-              <text class="arch__tech" x="14" y="51">four providers</text>
+              <text class="arch__tech" x="14" y="51">several providers</text>
             </g><g class="arch__node" data-node="guard" tabindex="0" role="button" aria-describedby="arch-clinic-ai-guard" style="--i:4" transform="translate(612 146)">
               <rect width="188" height="72" rx="2" />
               <text class="arch__name" x="14" y="29">Price guard</text>
@@ -130,7 +130,7 @@
               <p class="arch__detail-desc">Text or a voice note, in the patient&#x27;s language.</p>
             </div>
             <figcaption>Select a component to see what it does and what it connects to.<span class="arch__swipe"> On a narrow screen, swipe the drawing sideways to see all of it.</span></figcaption>
-            <ul class="arch__list"><li id="arch-clinic-ai-wa" data-node="wa"><strong>Patient</strong> <span class="arch__tech-full">WhatsApp</span> — Text or a voice note, in the patient&#x27;s language.</li><li id="arch-clinic-ai-hook" data-node="hook"><strong>Webhook</strong> <span class="arch__tech-full">WhatsApp Cloud API · Express</span> — Delivery runs in a per-user promise queue, before the assistant turn is committed.</li><li id="arch-clinic-ai-whisper" data-node="whisper"><strong>Voice worker</strong> <span class="arch__tech-full">faster-whisper, local</span> — Voice notes transcribed on the clinic&#x27;s own machine, with a four-level fallback chain; the hosted demo uses an online Whisper.</li><li id="arch-clinic-ai-llm" data-node="llm"><strong>Model</strong> <span class="arch__tech-full">four providers</span> — Anthropic, Azure OpenAI, ECS or any OpenAI-compatible endpoint; drafts the reply and any booking marker.</li><li id="arch-clinic-ai-guard" data-node="guard"><strong>Price guard</strong> <span class="arch__tech-full">allow-list</span> — Any figure not on the clinic&#x27;s list and the whole reply is discarded, booking included.</li><li id="arch-clinic-ai-book" data-node="book"><strong>Booking</strong> <span class="arch__tech-full">weekly calendar</span> — Eight classes of bad booking marker are rejected before an appointment exists.</li><li id="arch-clinic-ai-ops" data-node="ops"><strong>Command center</strong> <span class="arch__tech-full">vanilla JS · SQLite · PWA</span> — A manager assigns a chat; a coordinator takes it over in one click and the assistant goes quiet from the next message.</li></ul>
+            <ul class="arch__list"><li id="arch-clinic-ai-wa" data-node="wa"><strong>Patient</strong> <span class="arch__tech-full">WhatsApp</span> — Text or a voice note, in the patient&#x27;s language.</li><li id="arch-clinic-ai-hook" data-node="hook"><strong>Webhook</strong> <span class="arch__tech-full">WhatsApp Cloud API · Express</span> — Delivery runs in a per-user promise queue, before the assistant turn is committed.</li><li id="arch-clinic-ai-whisper" data-node="whisper"><strong>Voice worker</strong> <span class="arch__tech-full">faster-whisper, local</span> — Voice notes transcribed on the clinic&#x27;s own machine, with a four-level fallback chain; the hosted demo uses an online Whisper.</li><li id="arch-clinic-ai-llm" data-node="llm"><strong>Model</strong> <span class="arch__tech-full">several providers</span> — Anthropic, Azure OpenAI or any OpenAI-compatible endpoint; drafts the reply and any booking marker.</li><li id="arch-clinic-ai-guard" data-node="guard"><strong>Price guard</strong> <span class="arch__tech-full">allow-list</span> — Any figure not on the clinic&#x27;s list and the whole reply is discarded, booking included.</li><li id="arch-clinic-ai-book" data-node="book"><strong>Booking</strong> <span class="arch__tech-full">weekly calendar</span> — Eight classes of bad booking marker are rejected before an appointment exists.</li><li id="arch-clinic-ai-ops" data-node="ops"><strong>Command center</strong> <span class="arch__tech-full">vanilla JS · SQLite · PWA</span> — A manager assigns a chat; a coordinator takes it over in one click and the assistant goes quiet from the next message.</li></ul>
           </figure>
         </section>
         <section class="case__sec" id="engineering" aria-labelledby="engineering-h">
@@ -160,9 +160,9 @@
         </div>
       </div>
       <nav class="case__pager wrap" aria-label="More projects">
-        <a href="tripmate" class="pager pager--prev"><span>Previous</span><strong>TripMate</strong></a>
+        <a href="tachkilti" class="pager pager--prev"><span>Previous</span><strong>Tachkilti</strong></a>
         <a href="../projects" class="pager pager--all"><span>Back to</span><strong>All projects</strong></a>
-        <a href="auto-ecole" class="pager pager--next"><span>Next</span><strong>Auto-École</strong></a>
+        <a href="elise-studio" class="pager pager--next"><span>Next</span><strong>Elise.Studio</strong></a>
       </nav>
     </main>
     <footer class="footer">
@@ -170,7 +170,7 @@
         <dl class="titleblock" aria-label="About this site">
           <div><dt>Drawn by</dt><dd>Yassine Sboui</dd></div>
           <div><dt>Sheet</dt><dd>Case study: Clinic AI</dd></div>
-          <div><dt>Revision</dt><dd>14 Dec 2026</dd></div>
+          <div><dt>Revision</dt><dd>15 Dec 2026</dd></div>
           <div><dt>Location</dt><dd>Tunis</dd></div>
           <div><dt>Built with</dt><dd>HTML, CSS and plain JavaScript — no framework, no build step in the browser</dd></div>
         </dl>

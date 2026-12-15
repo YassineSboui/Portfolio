@@ -16,22 +16,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://yassinesboui.vercel.app/work/clinic-ai</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://yassinesboui.vercel.app/work/elise-studio</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://yassinesboui.vercel.app/work/neolibrary</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://yassinesboui.vercel.app/work/talent-bridge</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://yassinesboui.vercel.app/work/warrachain</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -41,7 +31,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://yassinesboui.vercel.app/work/clinic-ai</loc>
+    <loc>https://yassinesboui.vercel.app/work/neolibrary</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yassinesboui.vercel.app/work/warrachain</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -52,6 +47,11 @@
   </url>
   <url>
     <loc>https://yassinesboui.vercel.app/work/mrayaq</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yassinesboui.vercel.app/work/talent-bridge</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
